@@ -1,0 +1,22 @@
+# Data files
+*.nc
+*.h5
+*.mat
+*.bin
+
+# Images and outputs
+*.png
+*.jpg
+*.tif
+*.gif
+*.fig
+*.mp4
+
+# Temp / logs
+*.log
+*.tmp
+*.asv
+
+# OS
+Thumbs.db
+.DS_Store
